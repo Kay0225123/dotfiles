@@ -1,0 +1,71 @@
+@import "/home/Caio/.cache/wal/colors-waybar.css";
+
+/* Map pywal colors to semantic variables */
+@define-color wofi_background       @background;
+@define-color wofi_text             @color7;
+@define-color wofi_selected_bg      @color4;
+@define-color wofi_selected_text    @color0;
+@define-color wofi_input_text       @color7;
+
+*{
+  border: none;
+  box-shadow: none;
+  outline: none;
+}
+
+window {
+  font-size: 14px;
+  font-family: "JetBrains Mono";
+  background-color: @wofi_background;
+  border-radius: 8px;
+  opacity: 0.90;
+}
+
+#outer-box {
+  margin: 10px 10px 20px 10px;
+  background-color: @wofi_background;
+  opacity: 0.90;
+}
+
+#inner-box {
+  margin: 10px;
+  background-color: @wofi_background;
+  opacity: 0.90;
+}
+
+#entry {
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+#entry #text {
+  padding: 0px 0px 0px 10px;
+  font-weight: normal;
+  color: @wofi_text;
+}
+
+#entry:selected {
+  background-color: @wofi_selected_bg;
+}
+
+#entry:selected #text {
+  padding: 0px 0px 0px 10px;
+  font-weight: normal;
+  color: @wofi_selected_text;
+}
+
+#input {
+  background: transparent;
+  margin: 0px 5px 0px 20px;
+  color: @wofi_input_text;
+  padding: 5px;
+}
+
+#image {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+#scroll {
+  margin: 0px;
+}

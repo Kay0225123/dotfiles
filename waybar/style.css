@@ -1,0 +1,316 @@
+
+/*----------------*/
+/*-----GLOBAL-----*/
+/*----------------*/
+@import "/home/Caio/.cache/wal/colors-waybar.css";
+/* Map pywal colors to theme variables */
+@define-color modules_background @background;
+@define-color modules_background_alpha  rgba(14, 23, 33, 0.4);
+
+@define-color workspaces_button_off @color1;
+@define-color workspaces_button_on @foreground;
+
+@define-color spotify_idle @color2;
+@define-color spotify_hover @color10;
+
+@define-color tray_menu @background;
+@define-color tray_menu_border @color1;
+@define-color tray_menu_item @foreground;
+@define-color tray_menu_item_hover @foreground;
+@define-color tray_menu_item_hover_background @color8;
+
+@define-color clock_idle @foreground;
+@define-color clock_hover @color8;
+
+@define-color weather_idle @color6;
+@define-color weather_hover @color14;
+
+@define-color temperature_idle @color5;
+@define-color temperature_hover @color13;
+
+@define-color brightness_idle @color5;
+@define-color brightness_hover @color13;
+
+@define-color sound_idle @color3;
+@define-color sound_hover @color11;
+
+@define-color bluetooth_idle @color4;
+@define-color bluetooth_hover @color12;
+
+@define-color network_idle @color4;
+@define-color network_hover @color12;
+
+@define-color power_idle @color2;
+@define-color power_hover @color10;
+
+@define-color tooltip_background @background;
+@define-color tooltip_text @foreground;
+
+* {
+  font-family: "JetBrainsMono Nerd Font", "JetBrainsMono Nerd Font";
+  font-weight: 600;
+  font-size: 16px;
+}
+.background-color {
+  opacity: 0.5; /* 50% transparency */
+}
+#waybar {
+  background-color: transparent ;
+
+}
+
+
+/*@modules_background*/
+/*--------------------*/
+/*-----WORKSPACES-----*/
+/*--------------------*/
+
+#workspaces {
+  margin-left: 6px;
+  margin-right: 16px;
+}
+
+#workspaces button {
+  color: @workspaces_button_off;
+
+  margin: 0px;
+  padding: 0px;
+
+  transition: all 0.3s ease;
+}
+
+#workspaces button.active {
+  color: @workspaces_button_on;
+
+  transition: all 0.3s ease;
+}
+
+#workspaces button:hover {
+  background: none;
+
+  color: @workspaces_button_on;
+
+  box-shadow: none;
+  text-shadow: none;
+  transition: none;
+  border-color: transparent;
+
+  transition: all 0.3s ease;
+}
+
+/*-----------------*/
+/*-----SPOTIFY-----*/
+/*-----------------*/
+
+#custom-spotify {
+  color: @spotify_idle;
+
+  margin-right: 16px;
+
+  transition: all 0.3s ease;
+}
+
+#custom-spotify:hover {
+  color: @spotify_hover;
+
+  transition: all 0.3s ease;
+}
+
+#tray menu {
+  background-color: @tray_menu;
+  border: 2px solid @tray_menu_border;
+}
+
+#tray menu menuitem {
+  color: @tray_menu_item;
+}
+
+#tray menu menuitem:hover {
+  color: @tray_menu_item_hover;
+  background-color: @tray_menu_item_hover_background;
+}
+
+/*---------------*/
+/*-----CLOCK-----*/
+/*---------------*/
+
+#clock {
+  color: @clock_idle;
+
+  margin-right: 16px;
+
+  transition: all 0.3s ease;
+}
+
+#clock:hover {
+  color: @clock_hover;
+
+  transition: all 0.3s ease;
+}
+
+/*-----------------*/
+/*-----WEATHER-----*/
+/*-----------------*/
+
+#custom-weather {
+  color: @weather_idle;
+
+  transition: all 0.3s ease;
+}
+
+#custom-weather:hover {
+  color: @weather_hover;
+
+  transition: all 0.3s ease;
+}
+
+/*----------------------------------*/
+/*-----WL-GAMMARELAY-TEMPERATURE-----*/
+/*----------------------------------*/
+
+#custom-wl-gammarelay-temperature {
+  color: @temperature_idle;
+
+  margin-right: 12px;
+
+  transition: all 0.3s ease;
+}
+
+#custom-wl-gammarelay-temperature:hover {
+  color: @temperature_hover;
+
+  transition: all 0.3s ease;
+}
+
+/*----------------------------------*/
+/*-----WL-GAMMARELAY-BRIGHTNESS-----*/
+/*----------------------------------*/
+
+#custom-wl-gammarelay-brightness {
+  color: @brightness_idle;
+
+  margin-right: 12px;
+
+  transition: all 0.3s ease;
+}
+
+#custom-wl-gammarelay-brightness:hover {
+  color: @brightness_hover;
+
+  transition: all 0.3s ease;
+}
+
+/*---------------------*/
+/*-----WIREPLUMBER-----*/
+/*---------------------*/
+
+#custom-wireplumber {
+  color: @sound_idle;
+
+  margin-right: 16px;
+
+  transition: all 0.3s ease;
+}
+
+#custom-wireplumber:hover {
+  color: @sound_hover;
+
+  transition: all 0.3s ease;
+}
+
+/*-------------------*/
+/*-----GROUP END-----*/
+/*-------------------*/
+
+#group-end {
+  margin-right: 16px;
+}
+
+/*-------------------*/
+/*-----BLUETOOTH-----*/
+/*-------------------*/
+
+#bluetooth {
+  color: @bluetooth_idle;
+
+  margin-right: 12px;
+
+  transition: all 0.3s ease;
+}
+
+#bluetooth.off {
+  transition: all 0.3s ease;
+}
+
+#bluetooth:hover {
+  color: @bluetooth_hover;
+
+  transition: all 0.3s ease;
+}
+
+/*-----------------*/
+/*-----NETWORK-----*/
+/*-----------------*/
+
+#network {
+  color: @network_idle;
+
+  transition: all 0.3s ease;
+}
+
+#network:hover {
+  color: @network_hover;
+
+  transition: all 0.3s ease;
+}
+
+/*---------------*/
+/*-----POWER-----*/
+/*---------------*/
+
+#custom-power,
+#custom-lock,
+#custom-reboot {
+  color: @power_idle;
+
+  transition: all 0.3s ease;
+}
+
+#custom-power {
+  padding-right: 12px;
+}
+
+#custom-reboot {
+  padding-right: 12px;
+}
+
+#custom-lock {
+  padding-right: 12px;
+}
+
+#custom-power:hover,
+#custom-lock:hover,
+#custom-reboot:hover {
+  color: @power_hover;
+
+  transition: all 0.3s ease;
+}
+
+/*-----------------*/
+/*-----TOOLTIP-----*/
+/*-----------------*/
+
+tooltip {
+  background-color: @tooltip_background;
+}
+
+#battery{
+  margin: 2px 4px;
+  border-radius: 6px;
+  padding-right: 12px;
+  
+}
+
+tooltip label {
+  color: @tooltip_text;
+}
